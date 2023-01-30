@@ -1,4 +1,4 @@
-# Important information for Deadline 1
+![diagram](https://user-images.githubusercontent.com/71070513/215601188-57b9ad16-04b0-4560-a413-57f1b1ec4709.png)# Important information for Deadline 1
 
 
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))*
