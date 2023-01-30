@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: The track database contains a minimum of 5 tracks. Information/actions are represented with hypermedia. Users can contact the database and add text updates (300 letters?) about the track with timestamps to keep them in order. They can also read comments from other users. New messages always show on top. Maximum amount of updates is 10 for each track. Diagram attachment: /uploads/diagram.png
+:pencil2: The track database contains a minimum of 5 tracks. Information/actions are represented with hypermedia. Users can contact the database and add text updates (300 letters?) about the track with timestamps to keep them in order. They can also read comments from other users. New messages always show on top. Maximum amount of updates is 10 for each track. Diagram attachment: ![diagram](https://user-images.githubusercontent.com/71070513/215601188-57b9ad16-04b0-4560-a413-57f1b1ec4709.png)
 
 ---
 
