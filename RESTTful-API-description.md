@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here* Skidata service is for sharing information about the conditions on skiing tracks.
+:pencil2: Skidata service is for sharing information about the conditions on skiing tracks. Text updates can be added to the skiing track database by any user. Anyone can read recent comments from the database through the API. If unrelated messages flood the service, registration of users can be added later. This API could be a part of some currently available service, such as the Fluent Outdoors (https://oulu.fluentprogress.fi/outdoors/) in Oulu. You could attach comments and pictures to the map of tracks and report a fallen tree or other problems. For this added service user registration and possibly reputation system of users would be needed.
 
 ---
 
@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: The track database contains a minimum of 5 tracks. Information/actions are represented with hypermedia. Users can contact the database and add text updates (300 letters?) about the track with timestamps to keep them in order. They can also read comments from other users. New messages always show on top. Maximum amount of updates is 10 for each track. Diagram attachment: /uploads/diagram.png
 
 ---
 
@@ -107,7 +107,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Hypermedia provides the interface. A human usable browser client uses HTTP requests (methods) to POST new updates or to receive (GET) selected track updates from the database using URLs. Data is encapsulated and transmitted using JSON. HTTP response then informs if the action was succesful and contains the data. Users cannot add new tracks (PUT) or delete updates (DELETE). A machine to machine web service (unary method) uses similar HTTP methods to transfer information from the database.
 
 
 
@@ -129,7 +129,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: Fluent Outdoors provides information on skiing tracks. Users cannot add comments only read the newest messages from maintenance. The service shows a map of Oulu area with skiing tracks highlighted. Selecting a track shows information on the maintenance with additional comments. You can only receive information in this service. I classify this API as hypermedia driven. Web browser is the client used.
 
 ---
 
